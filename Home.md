@@ -1,6 +1,6 @@
 # Equilibrium
 ## Overview
-Equilibrium will be a game based on naturaly feeling systems and finding healthy equilibrium of those systems through intuition. The most prominent and dynamic system in Equilibrium is the [fluid/terrain simulation](Fluid/Terrain System). Equilibrium contains a somewhat realistic fluid-flow-over-terrain-and-erosion system which will be used by the player, in combination with terrain modification, to obtain most other goals.
+Equilibrium will be a game based on naturaly feeling systems and finding healthy equilibrium of those systems through intuition. The most prominent and dynamic system in Equilibrium is the [fluid/terrain simulation](Fluid_Terrain_System). Equilibrium contains a somewhat realistic fluid-flow-over-terrain-and-erosion system which will be used by the player, in combination with terrain modification, to obtain most other goals.
 
 ## Story
 The current narrative of equilibrium is that the main character lands on an ambiguous [planet](The Planet) that has many familiarities to earth. However, this planet's environment is in bad shape. The atmosphere is almost non-existent and the entire planet is at below freezing temperatures. The character's directive is to terraform this planet. The tools he has to do so are some basic seeds, some blueprints, an advanced device that generates seemingly unlimited water, and a shovel.
