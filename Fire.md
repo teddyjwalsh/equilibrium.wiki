@@ -1,0 +1,2 @@
+# Overview
+Fire provides light and heat to anything nearby it. It requires a certain level of oxygen in the atmosphere to stay lit. It uses oxygen locally around it causing players that are nearby to use more reserve oxygen.
