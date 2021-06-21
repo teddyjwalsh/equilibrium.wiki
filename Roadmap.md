@@ -15,15 +15,15 @@ This page is intended to be a detailed development roadmap for equilibrium. It s
 ## Milestone Breakdown
 
 ### BGFX
-x RenderableMesh
+- RenderableMesh
 - Mesh:
     - OBJ file loading
-x Buffer
+- Buffer
 - Material:
     - Node system
     - uniform system
-x Shader
-x Camera
+- Shader
+- Camera
 - Light
     - Point light
     - Directional light
