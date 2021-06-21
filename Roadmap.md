@@ -59,6 +59,8 @@ BIG unkown!
 - Implement player action
 - Inventory component
 - Item placement/pickup
+- Shovel 
+- Bucket
 
 ### Greenery System
 - Implement plant entity
