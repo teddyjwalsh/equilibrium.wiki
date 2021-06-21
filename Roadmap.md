@@ -55,6 +55,8 @@ BIG unkown!
 - Implement player movement
 - Implement player action
 - Inventory system
+- Item placement/pickup
+
 
 ### Greenery System
 - Implement plant entity
@@ -72,6 +74,8 @@ BIG unkown!
 - Implement oxygen system
 - Implement temperature system
 - Update greenery system
+- Implement Oxygen collector item
+- Implement player oxygen system
 
 ### Weather system
 - Implement water evaporation in fluid system based on temperature
