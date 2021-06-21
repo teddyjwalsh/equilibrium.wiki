@@ -3,3 +3,6 @@ Oxygen in Equilibrium is a resource that the player needs to survive. The fundam
 
 # Player Usage
 Oxygen, in the case of being in the player's suit, can be thought of as the player's energy. When the player is standing still, it is consumed at a fixed rate. It is consumed at an increased rate when the player performs actions such as moving or digging. Moving up hill consumes more energy than down or constant elevation.
+
+## Oxygen Usage With Movement
+It is generally intuitive as to how much oxygen an action might use. Going up hill uses much more energy than moving on flat terrain and going down hill uses less. Going uphill uses a large amount more than you might expect, however. This is to limit early progression by limiting where you can place your first water spring.
