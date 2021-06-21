@@ -13,8 +13,14 @@ The player has ways of manipulating the terrain and in turn, the fluid. The firs
 
 ### Greenery
 The planet, as the player first lands on it, has very limited greenery. Greenery is what contributes oxygen to the planet's atmosphere and is one of the pillars of terraforming. Greenery requires CO2 to grow and will grow better in healthy dirt. Greenery can grow in other cases but will be limited. 
-Healthy dirt is dirt that is near water.
+Healthy dirt is dirt that is near water and gets moderate to heavy sunlight.
 
+### Atmosphere
+The planet's atmosphere at the start of the game is very thin with only a tiny amount of oxygen and CO2 and is also very cold. The amount of oxygen is not nearly enough for the player to survive long term and the amount of CO2 is only enough for some small basic plants to survive. The atmosphere is replenished through greenery and wildlife. As the atmosphere is replenished, specifically CO2, the temperature will rise.
+
+
+### Weather
+Weather will start to occur as the planet becomes more habitable. As the temperature rises and the planet gets more water content, rain will start to happen. Rain is very good for the health of the planet is it helps greenery grow less player accessible areas.
 
 
 
