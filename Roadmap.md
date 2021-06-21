@@ -45,6 +45,8 @@ BIG unkown!
 
 ### Fluid/Terrain system
 - Implement system in engine
+- Implement terrain component
+- Implement fluid component
 - Get visible in bgfx
     - Write compute shaders for basic pixel display
 - Get multiple materials system working
@@ -52,16 +54,19 @@ BIG unkown!
 
 ### Player Movement and Environment Interaction
 - Implement player entity
+    - Oxygen inhaler component
 - Implement player movement
 - Implement player action
-- Inventory system
+- Inventory component
 - Item placement/pickup
-
 
 ### Greenery System
 - Implement plant entity
+- Light detector component
+- Temp detector component
+- Implement atmosphere inhaler component
 - Implement plant graphics
-- Implement growth logic
+- Implement growth system
 
 ### Raytracing/Lighting
 - Write raytracing compute shader
@@ -70,11 +75,12 @@ BIG unkown!
 
 ### Atmosphere System
 - Implement as system in engine
-- Implement CO2 system
-- Implement oxygen system
-- Implement temperature system
+- Implement CO2 component
+- Implement oxygen component
+- Implement temperature component
 - Update greenery system
 - Implement Oxygen collector item
+    - Atmosphere inhaler component
 - Implement player oxygen system
 
 ### Weather system
