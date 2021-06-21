@@ -1,0 +1,2 @@
+# Overview
+Carbon Dioxide, or referred to hereon as CO2, is a resource that exists solely in the atmosphere. It is consumed by greenery and created by wildlife. Its content in the atmosphere is the primary factor in determining the planet's average temperature.
