@@ -23,6 +23,7 @@ def ray_into_quadtree(origin, direction, node):
         if node.data:
             return hit, intersect
         else:
-            for child in node.children:
+            sorted_children = sort_children_by_proximity(node.children, origin)
+            for child in sorted_children:
                 ray_into_quadtree(origin, direction, child)
 
