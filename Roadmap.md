@@ -89,3 +89,8 @@ BIG unkown!
 - Implement water evaporation in fluid system based on temperature
 - Implement rain system with water evap as input
 - Implement random rain logic with output to fluid system
+
+### Basic Audio Engine
+- Integrate basic audio playback into ECS
+    - Voicebox component
+    - Could be positional
