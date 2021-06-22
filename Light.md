@@ -12,3 +12,17 @@ The first proposal is fairly standard raytracing. There would be a standard came
 The second proposal is top down, coordinate per pixel raytracing. The idea is to assume an orthoganal totally top down viewpoint. This would remove the need to shoot a ray from the camera to the landscape as it would be assumed that the ray hit the coordinate that lines up with its pixel.
 
 The third proposal is the same as the second, except we offset the display of a ray return in screen space by a number proportional to the terrain height. Basically, if the landscape height under pixel x, y is h, then we display the result from that pixel not at pixel x,y but at pixel x, y+k*h. With h being an arbitrary constant of preference. This should make a fake 3D effect that might be visually pleasing.
+
+## Ray-heightmap Intersection
+In order to use any raytracing with our terrain, we likely have to find some sort of algorithm to calculate or approximate a ray's intersection with a surface defined by a height map. Current proposals for the algorithm are as follows:
+1. Quad tree containing maximum height for contained nodes. This would allow a ray to travel within a node as far as it stays above the maximum height of the node.
+def ray_into_quadtree(origin, direction, node):
+    cur_box = get_box_defined_by_node_and_height(node)
+    hit, intersect = ray_intersect_box(origin, direction, cur_box)
+    if hit:
+        if node.data:
+            return hit, intersect
+        else:
+            for child in node.children:
+                ray_into_quadtree(origin, direction, child)
+
