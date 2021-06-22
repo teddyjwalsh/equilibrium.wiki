@@ -70,6 +70,15 @@ BIG unkown!
 - Implement plant graphics
 - Implement growth system
 
+### Wildlife System
+- Animal entity
+    - Lung component
+    - Position component
+    - Animal Brain component
+    - Action Component?
+- Wildlife system
+    - Controls animal brains. Seeks out food/water, scared of humans
+
 ### Raytracing/Lighting
 - Write raytracing compute shader
 - Implement as system in engine
